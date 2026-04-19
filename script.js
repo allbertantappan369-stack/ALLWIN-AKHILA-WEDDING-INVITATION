@@ -1,0 +1,1 @@
+const track=document.getElementById('track');let index=0;const totalSlides=7;setInterval(()=>{index=(index+1)%totalSlides;track.style.transform=`translateX(-${index*100}%)`;},3000);
